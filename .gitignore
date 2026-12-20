@@ -168,6 +168,16 @@ demos/foodvision_big/
 demos/foodvision_mini/
 flagged/
 
+# IDE / Editor settings
+.idea/
+.vscode/
+
 # Docs
 .cache
 mkdocs-material-insiders
+
+# Local datasets & exercise artifacts
+data/MNIST/
+extras/exercises/FashionMNIST/
+extras/exercises/models/
+demos/*.pth
