@@ -1,5 +1,28 @@
 # Learn PyTorch for Deep Learning
 
+> **Personal Fork — Completed Exercises & Modular Code**
+>
+> This fork of Daniel Bourke's [Zero to Mastery Learn PyTorch for Deep Learning](https://github.com/mrdbourke/pytorch-deep-learning) repository contains my completed exercises across all 10 sections (00–09) and a reusable modular PyTorch training package (including TinyVGG and Vision Transformer / ViT implementations).
+
+## Completed Exercises & Projects
+
+| Section | Completed Exercise Notebook |
+| --- | --- |
+| 00 — PyTorch Fundamentals | [00_pytorch_fundamentals_exercises.ipynb](extras/exercises/00_pytorch_fundamentals_exercises.ipynb) |
+| 01 — PyTorch Workflow | [01_pytorch_workflow_exercises.ipynb](extras/exercises/01_pytorch_workflow_exercises.ipynb) |
+| 02 — PyTorch Neural Network Classification | [02_pytorch_classification_exercises.ipynb](extras/exercises/02_pytorch_classification_exercises.ipynb) |
+| 03 — PyTorch Computer Vision | [03_pytorch_computer_vision_exercises.ipynb](extras/exercises/03_pytorch_computer_vision_exercises.ipynb) |
+| 04 — PyTorch Custom Datasets | [04_pytorch_custom_datasets_exercises.ipynb](extras/exercises/04_pytorch_custom_datasets_exercises.ipynb) |
+| 05 — PyTorch Going Modular | [05_pytorch_going_modular_exercise_template.ipynb](extras/exercises/05_pytorch_going_modular_exercise_template.ipynb) & [modular_model/](extras/exercises/modular_model/README.md) |
+| 06 — PyTorch Transfer Learning | [06_pytorch_transfer_learning_exercises.ipynb](extras/exercises/06_pytorch_transfer_learning_exercises.ipynb) |
+| 07 — PyTorch Experiment Tracking | [07_pytorch_experiment_tracking_exercise_template.ipynb](extras/exercises/07_pytorch_experiment_tracking_exercise_template.ipynb) |
+| 08 — PyTorch Paper Replicating (ViT) | [08_pytorch_paper_replicating_exercises.ipynb](extras/exercises/08_pytorch_paper_replicating_exercises.ipynb) & [vit.py](extras/exercises/modular_model/vit.py) |
+| 09 — PyTorch Model Deployment | [09_pytorch_model_deployment_exercises.ipynb](extras/exercises/09_pytorch_model_deployment_exercises.ipynb) |
+
+See [extras/exercises/modular_model/README.md](extras/exercises/modular_model/README.md) for usage instructions for the modular training, inference, and ViT scripts.
+
+---
+
 Welcome to the [Zero to Mastery Learn PyTorch for Deep Learning course](https://dbourke.link/ZTMPyTorch), the second best place to learn PyTorch on the internet (the first being the [PyTorch documentation](https://pytorch.org/docs/stable/index.html)).
 
 * **Update April 2023:** New [tutorial for PyTorch 2.0](https://www.learnpytorch.io/pytorch_2_intro/) is live! And because PyTorch 2.0 is an additive (new features) and backward-compatible release, all previous course materials will *still* work with PyTorch 2.0.
